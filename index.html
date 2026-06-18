@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission Impossibrut</title>
+
+<link rel="icon" type="image/svg+xml"
+href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M18 46 L32 18 L46 46' fill='none' stroke='%2300d4ff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%2300d4ff'/%3E%3C/svg%3E">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="boot-screen">
+  <canvas id="matrix"></canvas>
+  <div class="boot-box">
+    <div id="boot-output"></div>
+  </div>
+</div>
+
+<div class="grid"></div>
+<div class="scanline"></div>
+<div class="orb"></div>
+
+<div class="container hidden" id="main-app">
+
+<header>
+<div class="status">● SYSTEM ONLINE</div>
+
+<div class="logo-wrap">
+<div class="logo-symbol">
+<svg viewBox="0 0 64 64" width="90" height="90">
+<path d="M18 46 L32 18 L46 46" stroke="#00d4ff" stroke-width="4" fill="none"/>
+<circle cx="32" cy="32" r="4" fill="#00d4ff"/>
+</svg>
+</div>
+</div>
+
+<h1 id="title">MISSION IMPOSSIBRUT</h1>
+<p class="subtitle" id="typing-role">Technical Problem Solver</p>
+<p class="subtext">Semester 1 — Semester Akhir</p>
+</header>
+
+<section class="stats">
+<div class="stat"><h2 id="count1">0</h2><span>DEPLOY</span></div>
+<div class="stat"><h2 id="count2">0</h2><span>SUCCESS</span></div>
+<div class="stat"><h2 id="count3">0</h2><span>ONLINE</span></div>
+</section>
+
+<section class="actions">
+<button onclick="showContent('services')">SERVICES</button>
+<button onclick="showContent('logs')">MISSION LOG</button>
+<button onclick="showContent('contact')">CONTACT</button>
+</section>
+
+<section class="panel" id="panel">
+<h2>WELCOME</h2>
+<p>
+Technical problem solver untuk mahasiswa IT.<br><br>
+Jasa bantuan tugas, deployment, troubleshooting,
+hingga portfolio website dari semester 1 sampai semester akhir.
+<br><br>
+Fast. Safe. Reliable.
+</p>
+</section>
+
+<section class="terminal">
+<div class="terminal-header">root@mission:~$</div>
+<div id="terminal-output"></div>
+<input id="terminal-input" placeholder="type command...">
+</section>
+
+</div>
+
+<footer id="footer" class="hidden">
+• Mission Impossibrut V.0.1 • Powered by FDL Project •
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
