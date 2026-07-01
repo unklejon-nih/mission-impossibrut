@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mission Impossibrut</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Impossibrut</title>
 
-<link rel="icon" type="image/svg+xml"
-href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M18 46 L32 18 L46 46' fill='none' stroke='%2300d4ff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%2300d4ff'/%3E%3C/svg%3E">
+  <link rel="icon" href="./assets/favicon.png">
 
-<link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
+<!-- BOOT -->
 <div id="boot-screen">
   <canvas id="matrix"></canvas>
   <div class="boot-box">
@@ -19,63 +22,157 @@ href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 
   </div>
 </div>
 
+<!-- BG FX -->
 <div class="grid"></div>
 <div class="scanline"></div>
 <div class="orb"></div>
 
-<div class="container hidden" id="main-app">
+<!-- MAIN -->
+<div id="app" class="hidden">
 
-<header>
-<div class="status">● SYSTEM ONLINE</div>
+  <div class="container">
 
-<div class="logo-wrap">
-<div class="logo-symbol">
-<svg viewBox="0 0 64 64" width="90" height="90">
-<path d="M18 46 L32 18 L46 46" stroke="#00d4ff" stroke-width="4" fill="none"/>
-<circle cx="32" cy="32" r="4" fill="#00d4ff"/>
-</svg>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="status">
+        <span class="status-dot"></span>
+        SYSTEM ACTIVE
+      </div>
+
+      <img src="./assets/logo.png" class="logo">
+
+      <h1 id="title">MISSION IMPOSSIBRUT</h1>
+      <h2>CLASSIFIED TECHNICAL UNIT</h2>
+
+      <p>
+        Academic Technical Assistance, Deployment Service,
+        and Digital Solutions.
+      </p>
+
+      <div class="badges">
+        <span><i class="fa-solid fa-bolt"></i> FAST</span>
+        <span><i class="fa-solid fa-shield"></i> SECURE</span>
+        <span><i class="fa-solid fa-user-secret"></i> CONFIDENTIAL</span>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="card stat-card">
+        <h3 id="count1">0</h3>
+        <span>Missions</span>
+      </div>
+
+      <div class="card stat-card">
+        <h3 id="count2">0</h3>
+        <span>Success Rate</span>
+      </div>
+
+      <div class="card stat-card">
+        <h3>24/7</h3>
+        <span>System Active</span>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="middle-grid">
+
+      <div class="card services">
+        <h3>Services</h3>
+
+        <div class="services-grid">
+          <div class="mini-card">
+            <i class="fa-solid fa-file-lines"></i>
+            <h4>Document</h4>
+            <p>CV, PPT, formatting.</p>
+          </div>
+
+          <div class="mini-card">
+            <i class="fa-solid fa-code"></i>
+            <h4>Technical</h4>
+            <p>Coding & debugging.</p>
+          </div>
+
+          <div class="mini-card">
+            <i class="fa-solid fa-server"></i>
+            <h4>Deployment</h4>
+            <p>VPS, SSL, Linux.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card why-us">
+        <h3>Why Us</h3>
+
+        <div class="why-grid">
+          <div><i class="fa-solid fa-lock"></i><span>Confidential</span></div>
+          <div><i class="fa-solid fa-bolt"></i><span>Fast</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Trusted</span></div>
+          <div><i class="fa-solid fa-shield"></i><span>Reliable</span></div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- TESTI -->
+    <section class="card testimonial">
+      <h3>Client Transmission Logs</h3>
+      <p>Verified feedback from previous missions.</p>
+
+      <div class="slider">
+        <div class="slide-track">
+          <img src="./assets/testimonials/testi-1.png">
+          <img src="./assets/testimonials/testi-2.png">
+          <img src="./assets/testimonials/testi-3.png">
+          <img src="./assets/testimonials/testi-1.png">
+          <img src="./assets/testimonials/testi-2.png">
+          <img src="./assets/testimonials/testi-3.png">
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM -->
+    <section class="bottom-grid">
+
+      <div class="card terminal-card">
+        <h3>Terminal Interface</h3>
+        <div id="terminal-output"></div>
+        <input id="terminal-input" placeholder="type command...">
+      </div>
+
+      <div class="card cta-card">
+        <h3>Ready For Your Mission?</h3>
+
+        <p>
+          No system is impossible.<br>
+          Only missions waiting to be solved.
+        </p>
+
+        <div class="cta-buttons">
+          <a href="https://wa.me/6285778048640">
+            <i class="fab fa-whatsapp"></i> Open Secure Channel
+          </a>
+
+          <a href="https://wa.me/6285853505849">
+            <i class="fab fa-whatsapp"></i> Open Secure Channel
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <p class="footer-title">MISSION IMPOSSIBRUT // SYSTEM ACTIVE</p>
+      <p class="footer-quote">
+        No system is impossible.<br>
+        Only missions waiting to be solved.
+      </p>
+      <p class="footer-copy">© 2026 Confidential Network</p>
+    </footer>
+
+  </div>
+
 </div>
-</div>
-
-<h1 id="title">MISSION IMPOSSIBRUT</h1>
-<p class="subtitle" id="typing-role">Technical Problem Solver</p>
-<p class="subtext">Semester 1 — Semester Akhir</p>
-</header>
-
-<section class="stats">
-<div class="stat"><h2 id="count1">0</h2><span>DEPLOY</span></div>
-<div class="stat"><h2 id="count2">0</h2><span>SUCCESS</span></div>
-<div class="stat"><h2 id="count3">0</h2><span>ONLINE</span></div>
-</section>
-
-<section class="actions">
-<button onclick="showContent('services')">SERVICES</button>
-<button onclick="showContent('logs')">MISSION LOG</button>
-<button onclick="showContent('contact')">CONTACT</button>
-</section>
-
-<section class="panel" id="panel">
-<h2>WELCOME</h2>
-<p>
-Technical problem solver untuk mahasiswa IT.<br><br>
-Jasa bantuan tugas, deployment, troubleshooting,
-hingga portfolio website dari semester 1 sampai semester akhir.
-<br><br>
-Fast. Safe. Reliable.
-</p>
-</section>
-
-<section class="terminal">
-<div class="terminal-header">root@mission:~$</div>
-<div id="terminal-output"></div>
-<input id="terminal-input" placeholder="type command...">
-</section>
-
-</div>
-
-<footer id="footer" class="hidden">
-• Mission Impossibrut V.0.1 • Powered by FDL Project •
-</footer>
 
 <script src="script.js"></script>
 </body>
