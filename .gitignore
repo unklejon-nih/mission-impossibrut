@@ -1,0 +1,11 @@
+﻿*.zip
+*.bak
+*.backup
+*.backup.html
+backup/
+backups/
+rev-*/
+mi-site-revisi/
+uploads/
+.DS_Store
+Thumbs.db
